@@ -1,11 +1,11 @@
 <div align="center">
-  <h1>Hi 👋, I'm Dharmender Grewal</h1>
-  <h3>Freelance Full-Stack Developer | Mobile App Creator | Data Scientist</h3>
-  <p>I build high-performance web platforms, cross-platform mobile apps, and data-driven systems.</p>
+  <!-- Dynamic Hero Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Dharmender%20Grewal&fontSize=60&fontAlignY=35&desc=Freelance%20Full-Stack%20Developer%20%7C%20Data%20Scientist&descSize=22&descAlignY=55" width="100%" alt="Hero Banner" />
+
+  <br>
 
   <p>
     <a href="https://www.nivaan.uk" target="_blank">Portfolio</a> •
-    <a href="https://twitter.com/dharmendergrewal" target="_blank">Twitter</a> •
     <a href="https://instagram.com/dharmendergrewal" target="_blank">Instagram</a>
   </p>
 
@@ -16,34 +16,40 @@
 
 ---
 
-### 🚀 Shipped Projects (Mobile & Web)
+### 💼 Freelance & Shipped Projects
 
-I specialize in taking ideas from zero to production. Here are the platforms and apps I have built and launched:
+I have partnered with numerous private clients, startups, and companies globally as a freelance developer, delivering custom web, mobile, and data solutions (client details kept confidential). 
+
+Here are a few of my own shipped products:
 
 * 📱 **[Calvisor](https://play.google.com/store/apps/details?id=com.calvisor.nivaan&hl=en_IN):** A highly optimized calorie tracking Android application focused on clean UI and seamless user experience.
-* 🎬 **[nextmovienow.com](https://nextmovienow.com):** A complete web platform designed for discovering, tracking, and exploring movies.
-* 📄 **[makemycv.online](https://makemycv.online):** A web-based tool that helps users build professional resumes quickly and easily.
+* 🎬 **[Nextmovienow.com](https://nextmovienow.com):** A complete web platform designed for discovering, tracking, and exploring movies.
+* 📄 **[Makemycv.online](https://makemycv.online):** A web-based tool that helps users build professional resumes quickly and easily.
 * 🎥 **Aura Teleprompter:** A specialized utility app built for content creators and presenters *(Link coming soon)*.
 
 ---
 
 ### 📊 Data Science & Master's Projects
+*(MSc Data Science, University of Hertfordshire)*
 
-During my Master's at the University of Hertfordshire, I developed several complex data science and machine learning pipelines:
+🌍 **Climate Change & Economic Analysis**
+> Automated a Python pipeline fetching live data from the World Bank API. Visualized correlations between GDP, urbanization, and global CO2 emissions using `Pandas`, `Matplotlib`, and `Seaborn`.
 
-* 🌍 **Climate Change & Economic Analysis:** Built an automated Python pipeline fetching live data from the World Bank API. Used Pandas, Matplotlib, and Seaborn to visualize the correlation between GDP, urbanization, and global CO2 emissions.
-* 🏠 **Housing Price Prediction:** Developed a machine learning regression model using Scikit-Learn to analyze real estate datasets and predict property values based on multi-variable housing features.
-* 🔬 **Advanced Data Research:** Conducted extensive statistical analysis, data cleaning, and visualization projects exploring complex datasets to draw actionable insights.
+🏠 **Housing Price Prediction (Machine Learning)**
+> Developed a robust regression model using `Scikit-Learn` to analyze real estate datasets and accurately predict property values based on multi-variable housing features.
+
+🔬 **Advanced Data Research**
+> Conducted extensive statistical analysis, data cleaning, and exploratory data analysis (EDA) on complex academic datasets to extract actionable insights.
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Quick Facts
 
-* 🎓 **Education:** Master's in Data Science from the **University of Hertfordshire, London**, and a Bachelor's in Computer Applications (BCA).
-* 💡 **What I Do:** I bridge the gap between beautiful frontend user interfaces and robust backend Python/Node.js solutions.
-* 🏋️ **Beyond Coding:** I am deeply passionate about fitness and health. I hold certifications in **Personal Training and Nutrition**, and you'll regularly find me training at the gym when I'm away from the keyboard.
-* 🌱 **Currently Learning:** Mastering **Lottie Animations** to integrate lightweight, high-performance animations into modern UIs.
-* 💬 **Let's Talk About:** Full-Stack Web/Mobile Development, UI/UX optimization, API integrations, and Data Science.
+* 🎓 **Background:** MSc Data Science *(Uni of Hertfordshire, London)* | BCA
+* 💡 **Focus:** Bridging beautiful frontend UIs with robust Python/Node.js backend architectures.
+* 🏋️ **Offline:** Certified Personal Trainer & Nutritionist. You'll usually find me at the gym.
+* 🌱 **Learning:** Integrating lightweight, high-performance Lottie Animations into modern UIs.
+* 💬 **Ask Me About:** Full-Stack Web/Mobile Dev, UI/UX optimization, APIs, and Data Science.
 
 ---
 
