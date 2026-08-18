@@ -86,22 +86,4 @@ Here are a few of my own shipped products:
 
 ---
 
-### 📊 GitHub Activity & Stats
 
-<div align="center">
-  <a href="https://github.com/dharmendergrewal">
-    <img src="https://github-readme-stats.vercel.app/api?username=dharmendergrewal&show_icons=true&locale=en&theme=transparent&hide_border=true&title_color=0e75b6&icon_color=0e75b6" alt="Dharmender's GitHub Stats" />
-  </a>
-</div>
-<br>
-<div align="center">
-  <a href="https://github.com/dharmendergrewal">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dharmendergrewal&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=true&title_color=0e75b6" alt="Top Languages" />
-  </a>
-</div>
-<br>
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dharmendergrewal&theme=clean&margin-w=15" alt="Trophies" />
-  </a>
-</div>
