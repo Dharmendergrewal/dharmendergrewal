@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Dynamic Hero Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Dharmender%20Grewal&fontSize=60&fontAlignY=35&desc=Freelance%20Full-Stack%20Developer%20%7C%20Data%20Scientist&descSize=22&descAlignY=55" width="100%" alt="Hero Banner" />
+  <img src="https://github.com/Dharmendergrewal/dharmendergrewal/blob/main/hero_image.png?raw=true" width="100%" alt="Hero Banner" />
 
   <br>
 
@@ -83,7 +83,3 @@ Here are a few of my own shipped products:
   <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
 </p>
-
----
-
-
