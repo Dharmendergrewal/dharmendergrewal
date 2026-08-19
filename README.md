@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Dynamic Hero Banner -->
-  <img src="https://github.com/Dharmendergrewal/dharmendergrewal/blob/main/hero_image.png?raw=true" width="100%" alt="Hero Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF8008,FFC837&height=250&section=header&text=Dharmender%20Grewal&fontSize=60&fontAlignY=35&desc=Freelance%20Full-Stack%20Developer%20%7C%20Data%20Scientist&descSize=22&descAlignY=55" width="100%" alt="Hero Banner" />
 
   <br>
 
@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=dharmendergrewal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=dharmendergrewal&label=Profile%20views&color=FF8008&style=flat" alt="Profile Views" />
   </p>
 </div>
 
