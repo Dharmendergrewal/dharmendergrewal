@@ -18,7 +18,7 @@
 
 ### 🏢 Professional Experience
 
-* 🛒 **Data Scientist @ Sainsbury's, UK** *(Jun 2024 - Present)*
+* 🛒 **Data Scientist @ Sainsbury's, UK** *(Jun 2024 - Jun 2026)*
   > Developing predictive machine learning models for supply chain optimization and conducting advanced customer segmentation.
 * 🚚 **Data Analyst (Part-time) @ Relay Technologies, UK** *(Oct 2023 - May 2024)*
   > Leveraged SQL and data modeling to build risk scores, segment users, and track key behavioral metrics.
