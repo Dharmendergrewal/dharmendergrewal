@@ -16,9 +16,20 @@
 
 ---
 
-### 💼 Freelance & Shipped Projects
+### 🏢 Professional Experience
 
-I have partnered with numerous private clients, startups, and companies globally as a freelance developer, delivering custom web, mobile, and data solutions (client details kept confidential). 
+* 🛒 **Data Scientist @ Sainsbury's, UK** *(Jun 2024 - Present)*
+  > Developing predictive machine learning models for supply chain optimization and conducting advanced customer segmentation.
+* 🚚 **Data Analyst (Part-time) @ Relay Technologies, UK** *(Oct 2023 - May 2024)*
+  > Leveraged SQL and data modeling to build risk scores, segment users, and track key behavioral metrics.
+* 💻 **Freelance Full-Stack Developer & Data Scientist** *(Jan 2023 - Present)*
+  > Partnering with private clients and local businesses globally to deliver scalable custom web, mobile, and data solutions.
+* 🖥️ **IT Support Assistant @ ETC Computer Centre, India** *(Sep 2020 - Dec 2022)*
+  > Provided hardware/software troubleshooting, system maintenance, and general technical support for local clients.
+
+---
+
+### 💼 Independent & Shipped Projects
 
 Here are a few of my own shipped products:
 
