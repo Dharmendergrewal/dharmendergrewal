@@ -29,16 +29,6 @@
 
 ---
 
-### 💼 Independent & Shipped Projects
-
-Here are a few of my own shipped products:
-
-* 📱 **[Calvisor](https://play.google.com/store/apps/details?id=com.calvisor.nivaan&hl=en_IN):** A highly optimized calorie tracking Android application focused on clean UI and seamless user experience.
-* 🎬 **[Nextmovienow.com](https://findnextmovie.com):** A complete web platform designed for discovering, tracking, and exploring movies.
-* 📄 **[Makemycv.online](https://makemycv.online):** A web-based tool that helps users build professional resumes quickly and easily.
-* 🎥 **Aura Teleprompter:** A specialized utility app built for content creators and presenters *(Link coming soon)*.
-
----
 
 ### 📊 Data Science & Master's Projects
 *(MSc Data Science, University of Hertfordshire)*
